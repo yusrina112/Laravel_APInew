@@ -1,0 +1,18 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class produk extends Model
+{
+    protected $fillable = ['kode_barang', 
+                            'nama_barang',
+                            'harga', 
+                            'stok', 
+                            'deskripsi', 
+                            'gambar', 
+                            'kategori', 
+                            'expiredDate', 
+                            'rating'];
+}
