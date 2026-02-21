@@ -24,7 +24,6 @@ class StoreProdukRequest extends FormRequest
             // 1. Ubah 'string' jadi 'integer' (sesuai migration kamu yg tipe datanya integer)
             // 2. Ubah 'unique:produk,kodeBarang' jadi 'unique:produks,kode_barang' (sesuai nama tabel & kolom di database)
             'kode_barang' => 'required|integer|unique:produk,kode_barang',
-            
             'nama_barang' => 'required|string|max:255',
             'harga'       => 'required|numeric|min:0',
             'stok'        => 'required|integer|min:0',
